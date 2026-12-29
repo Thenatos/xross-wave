@@ -8,9 +8,9 @@
 
 A free game launcher for Android handhelds, with moving themes, real glass and an AI companion that plays along with you.
 
-[![Android 13+](https://img.shields.io/badge/Android-13%2B-3ddc84)](#install) [![Version](https://img.shields.io/badge/Version-1.0-0a62ff)](../../releases/latest) [![Free, no ads](https://img.shields.io/badge/Free-no_ads-7426ff)](#)
+[![Android 13+](https://img.shields.io/badge/Android-13%2B-3ddc84)](#install) [![Version](https://img.shields.io/badge/Version-1.02-0a62ff)](../../releases/latest) [![Free, no ads](https://img.shields.io/badge/Free-no_ads-7426ff)](#)
 
-### [⬇ Download Xross Wave 1.0 (APK)](../../releases/latest)
+### [⬇ Download Xross Wave 1.02 (APK)](../../releases/latest)
 
 **English** • [Português](README.pt-BR.md)
 
@@ -49,7 +49,8 @@ Like any AI, it can be wrong sometimes.
 That is not a video: every wave is drawn live, at up to 60 fps, and reacts to you.
 
 - **One theme per console.** Move to another system and the wave, the color and the light change together
-- **19 animated themes and 24 colors.** Let each console have its own or choose one for everything
+- **21 animated themes and 24 colors.** Let each console have its own or choose one for everything
+- **It follows you into the game.** The opening screen keeps the theme of the console you came from
 - **They respond.** Waves ripple as you navigate and shift when you tilt the device
 - **Even the sticks follow.** On supported AYN devices, the stick lights take the color of the theme
 - **Easy on the battery.** The motion slows down when you stop and rests when you leave it alone
@@ -76,7 +77,7 @@ The classic cross: systems across the top, games going down. Browse by console o
 <table>
 <tr>
 <td valign="top" width="50%"><img src="images/xmb-gamecube.webp" alt="List with details"><br><b>List with details</b><br>Art, year, genre and play time beside the game.</td>
-<td valign="top" width="50%"><img src="images/xmb-ds.webp" alt="A different mood for each console"><br><b>A different mood for each console</b><br>The DS gets floating liquid drops.</td>
+<td valign="top" width="50%"><img src="images/xmb-ds.webp" alt="A different mood for each console"><br><b>A different mood for each console</b><br>The DS gets a sparkling wave, the GameCube gets floating liquid drops.</td>
 </tr>
 <tr>
 <td valign="top" width="50%"><img src="images/companies.webp" alt="By company"><br><b>By company</b><br>Choose the brand, then the console. The last one you played comes first.</td>
@@ -114,7 +115,7 @@ Pure black, with the pixels really off. Only the light of the theme remains.
 
 ## On top of any game
 
-Open these without leaving what you are playing.
+Open these without leaving what you are playing. They sit on the live theme, in Light, Dark and OLED.
 
 <table>
 <tr>
@@ -129,7 +130,9 @@ Open these without leaving what you are playing.
 - **Updates inside the launcher**: it tells you when there is a new version and installs it with one button
 - **145 systems** recognized, with the main Android emulators and RetroArch cores
 - **Covers and artwork** from TheGamesDB, Libretro and web image search
-- **Light, Dark and OLED**, two icon packs, your own wallpaper, and a preview before every choice
+- **146 console icons drawn for the launcher**, with a version for Light and another for Dark and OLED. You can also add your own icon pack
+- **Android apps** as a list or a grid, just like the games
+- **Light, Dark and OLED**, your own wallpaper, and a preview before every choice
 - **Touch and controller**, with button mapping
 - **8 languages**: English, Portuguese, Spanish, French, German, Italian, Japanese and Chinese
 

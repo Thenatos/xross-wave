@@ -8,9 +8,9 @@
 
 Um launcher de jogos gratuito para portáteis Android, com temas em movimento, vidro de verdade e uma IA que joga junto com você.
 
-[![Android 13+](https://img.shields.io/badge/Android-13%2B-3ddc84)](#instalar) [![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0-0a62ff)](../../releases/latest) [![Grátis, sem anúncios](https://img.shields.io/badge/Gr%C3%A1tis-sem_an%C3%BAncios-7426ff)](#)
+[![Android 13+](https://img.shields.io/badge/Android-13%2B-3ddc84)](#instalar) [![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.02-0a62ff)](../../releases/latest) [![Grátis, sem anúncios](https://img.shields.io/badge/Gr%C3%A1tis-sem_an%C3%BAncios-7426ff)](#)
 
-### [⬇ Baixar o Xross Wave 1.0 (APK)](../../releases/latest)
+### [⬇ Baixar o Xross Wave 1.02 (APK)](../../releases/latest)
 
 [English](README.md) • **Português**
 
@@ -49,7 +49,8 @@ Como toda IA, ela pode errar às vezes.
 Isto não é um vídeo de fundo: cada onda é desenhada na hora, a até 60 fps, e reage a você.
 
 - **Um tema para cada console.** Passe para outro sistema e a onda, a cor e a luz mudam juntas
-- **19 temas animados e 24 cores.** Deixe cada console com o seu ou escolha um para tudo
+- **21 temas animados e 24 cores.** Deixe cada console com o seu ou escolha um para tudo
+- **Acompanha você até o jogo.** A tela de abertura mantém o tema do console em que você estava
 - **Eles respondem.** As ondas se agitam quando você navega e se movem quando você inclina o aparelho
 - **Até os analógicos acompanham.** Nos aparelhos AYN compatíveis, a luz dos analógicos segue a cor do tema
 - **Leves para a bateria.** O movimento desacelera quando você para e descansa quando você deixa o aparelho de lado
@@ -76,7 +77,7 @@ A cruz clássica: sistemas no alto, jogos descendo. Navegue por console ou por e
 <table>
 <tr>
 <td valign="top" width="50%"><img src="images/xmb-gamecube.webp" alt="Lista com detalhes"><br><b>Lista com detalhes</b><br>Arte, ano, gênero e tempo de jogo ao lado.</td>
-<td valign="top" width="50%"><img src="images/xmb-ds.webp" alt="Um clima para cada console"><br><b>Um clima para cada console</b><br>No DS, gotas líquidas flutuando.</td>
+<td valign="top" width="50%"><img src="images/xmb-ds.webp" alt="Um clima para cada console"><br><b>Um clima para cada console</b><br>No DS, uma onda de brilho. No GameCube, gotas líquidas flutuando.</td>
 </tr>
 <tr>
 <td valign="top" width="50%"><img src="images/companies.webp" alt="Por empresa"><br><b>Por empresa</b><br>Escolha a marca, depois o console. O último que você jogou vem primeiro.</td>
@@ -114,7 +115,7 @@ Preto puro, com os pontos da tela apagados de verdade. Só a luz do tema fica.
 
 ## Por cima de qualquer jogo
 
-Abra sem sair do que você está jogando.
+Abra sem sair do que você está jogando. Eles aparecem sobre o tema em movimento, no Claro, no Escuro e no OLED.
 
 <table>
 <tr>
@@ -129,7 +130,9 @@ Abra sem sair do que você está jogando.
 - **Atualização pelo próprio launcher**: ele avisa quando há versão nova e instala com um botão
 - **145 sistemas** reconhecidos, com os principais emuladores de Android e núcleos do RetroArch
 - **Capas e artes** do TheGamesDB, do Libretro e da busca de imagens na internet
-- **Claro, Escuro e OLED**, dois pacotes de ícones, o seu papel de parede e prévia antes de cada escolha
+- **146 ícones de consoles desenhados para o launcher**, com uma versão para o Claro e outra para o Escuro e o OLED. Você também pode usar o seu próprio pacote de ícones
+- **Apps do Android** em lista ou em grade, como os jogos
+- **Claro, Escuro e OLED**, o seu papel de parede e prévia antes de cada escolha
 - **Toque e controle**, com mapeamento de botões
 - **8 idiomas**: português, inglês, espanhol, francês, alemão, italiano, japonês e chinês
 
