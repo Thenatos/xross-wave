@@ -8,9 +8,9 @@
 
 Um launcher de jogos gratuito para portáteis Android, com temas em movimento, vidro de verdade e uma IA que joga junto com você.
 
-[![Android 13+](https://img.shields.io/badge/Android-13%2B-3ddc84)](#instalar) [![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.02-0a62ff)](../../releases/latest) [![Grátis, sem anúncios](https://img.shields.io/badge/Gr%C3%A1tis-sem_an%C3%BAncios-7426ff)](#)
+[![Android 13+](https://img.shields.io/badge/Android-13%2B-3ddc84)](#instalar) [![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.03-0a62ff)](../../releases/latest) [![Grátis, sem anúncios](https://img.shields.io/badge/Gr%C3%A1tis-sem_an%C3%BAncios-7426ff)](#)
 
-### [⬇ Baixar o Xross Wave 1.02 (APK)](../../releases/latest)
+### [⬇ Baixar o Xross Wave 1.03 (APK)](../../releases/latest)
 
 [English](README.md) • **Português**
 
@@ -127,7 +127,7 @@ Abra sem sair do que você está jogando. Eles aparecem sobre o tema em moviment
 
 ## E tem mais
 
-- **Atualização pelo próprio launcher**: ele avisa quando há versão nova e instala com um botão
+- **Atualização pelo próprio launcher**: ele avisa quando há versão nova, mostra o que mudou com imagens em movimento e instala com um botão
 - **145 sistemas** reconhecidos, com os principais emuladores de Android e núcleos do RetroArch
 - **Capas e artes** do TheGamesDB, do Libretro e da busca de imagens na internet
 - **146 ícones de consoles desenhados para o launcher**, com uma versão para o Claro e outra para o Escuro e o OLED. Você também pode usar o seu próprio pacote de ícones

@@ -8,9 +8,9 @@
 
 A free game launcher for Android handhelds, with moving themes, real glass and an AI companion that plays along with you.
 
-[![Android 13+](https://img.shields.io/badge/Android-13%2B-3ddc84)](#install) [![Version](https://img.shields.io/badge/Version-1.02-0a62ff)](../../releases/latest) [![Free, no ads](https://img.shields.io/badge/Free-no_ads-7426ff)](#)
+[![Android 13+](https://img.shields.io/badge/Android-13%2B-3ddc84)](#install) [![Version](https://img.shields.io/badge/Version-1.03-0a62ff)](../../releases/latest) [![Free, no ads](https://img.shields.io/badge/Free-no_ads-7426ff)](#)
 
-### [⬇ Download Xross Wave 1.02 (APK)](../../releases/latest)
+### [⬇ Download Xross Wave 1.03 (APK)](../../releases/latest)
 
 **English** • [Português](README.pt-BR.md)
 
@@ -127,7 +127,7 @@ Open these without leaving what you are playing. They sit on the live theme, in 
 
 ## And also
 
-- **Updates inside the launcher**: it tells you when there is a new version and installs it with one button
+- **Updates inside the launcher**: it tells you when there is a new version, shows what changed with moving pictures and installs it with one button
 - **145 systems** recognized, with the main Android emulators and RetroArch cores
 - **Covers and artwork** from TheGamesDB, Libretro and web image search
 - **146 console icons drawn for the launcher**, with a version for Light and another for Dark and OLED. You can also add your own icon pack
