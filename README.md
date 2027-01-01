@@ -8,9 +8,9 @@
 
 A free game launcher for Android handhelds, with moving themes, real glass and an AI companion that plays along with you.
 
-[![Android 13+](https://img.shields.io/badge/Android-13%2B-3ddc84)](#install) [![Version](https://img.shields.io/badge/Version-1.03-0a62ff)](../../releases/latest) [![Free, no ads](https://img.shields.io/badge/Free-no_ads-7426ff)](#)
+[![Android 13+](https://img.shields.io/badge/Android-13%2B-3ddc84)](#install) [![Version](https://img.shields.io/badge/Version-1.04-0a62ff)](../../releases/latest) [![Free, no ads](https://img.shields.io/badge/Free-no_ads-7426ff)](#)
 
-### [⬇ Download Xross Wave 1.03 (APK)](../../releases/latest)
+### [⬇ Download Xross Wave 1.04 (APK)](../../releases/latest)
 
 **English** • [Português](README.pt-BR.md)
 
@@ -36,6 +36,7 @@ Stuck on a boss? Press **L3 + R3** in the middle of any game. Xross Wave takes a
 </table>
 
 - **It remembers.** Come back weeks later and ask "where did I stop?"
+- **It checks the guides.** It can search game guides on the internet before answering
 - **No spoilers.** It is told never to reveal what is still ahead in the story
 - **Talk or type.** Ask by voice, and hear the answer if you like
 - **Your own key.** It uses your Google Gemini key, and nothing is sent until you ask
@@ -65,6 +66,9 @@ The cards are not just transparent. They work like real glass: the wave passes b
 </tr>
 <tr>
 <td valign="top" width="100%"><img src="images/glass-light.webp" alt="On Light"><br><b>On Light</b><br>The same glass, now clear and bright.</td>
+</tr>
+<tr>
+<td valign="top" width="100%"><img src="images/new-glass.webp" alt="Crystal, new in 1.04"><br><b>Crystal, new in 1.04</b><br>A thick frame that works as a lens over the covers.</td>
 </tr>
 </table>
 
@@ -133,7 +137,9 @@ Open these without leaving what you are playing. They sit on the live theme, in 
 - **146 console icons drawn for the launcher**, with a version for Light and another for Dark and OLED. You can also add your own icon pack
 - **Android apps** as a list or a grid, just like the games
 - **Light, Dark and OLED**, your own wallpaper, and a preview before every choice
-- **Touch and controller**, with button mapping
+- **Touch and controller**, with button mapping and a full touch mode with on-screen buttons
+- **DualSense and Xbox by Bluetooth** working as the built-in controller, with vibration (tested only on the AYN Odin)
+- **Two screens** (experimental) and a layout that fits square and ultra-wide displays
 - **8 languages**: English, Portuguese, Spanish, French, German, Italian, Japanese and Chinese
 
 ## Install
@@ -165,7 +171,7 @@ Read the [privacy policy](PRIVACY.md).
 
 - Profile sync between devices with Google Drive
 - ScreenScraper support
-- Dual-screen devices
+- Testing on real dual-screen devices
 
 ## Good to know
 

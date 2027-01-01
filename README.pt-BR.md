@@ -8,9 +8,9 @@
 
 Um launcher de jogos gratuito para portáteis Android, com temas em movimento, vidro de verdade e uma IA que joga junto com você.
 
-[![Android 13+](https://img.shields.io/badge/Android-13%2B-3ddc84)](#instalar) [![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.03-0a62ff)](../../releases/latest) [![Grátis, sem anúncios](https://img.shields.io/badge/Gr%C3%A1tis-sem_an%C3%BAncios-7426ff)](#)
+[![Android 13+](https://img.shields.io/badge/Android-13%2B-3ddc84)](#instalar) [![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.04-0a62ff)](../../releases/latest) [![Grátis, sem anúncios](https://img.shields.io/badge/Gr%C3%A1tis-sem_an%C3%BAncios-7426ff)](#)
 
-### [⬇ Baixar o Xross Wave 1.03 (APK)](../../releases/latest)
+### [⬇ Baixar o Xross Wave 1.04 (APK)](../../releases/latest)
 
 [English](README.md) • **Português**
 
@@ -36,6 +36,7 @@ Travou em um chefe? Aperte **L3 + R3** no meio de qualquer jogo. O Xross Wave ti
 </table>
 
 - **Ela lembra.** Volte semanas depois e pergunte "onde eu parei?"
+- **Ela consulta os guias.** Pode pesquisar guias do jogo na internet antes de responder
 - **Sem spoilers.** Ela é orientada a nunca contar o que ainda vem na história
 - **Fale ou escreva.** Pergunte por voz e, se quiser, ouça a resposta
 - **A sua própria chave.** Usa a sua chave do Google Gemini, e nada é enviado até você perguntar
@@ -65,6 +66,9 @@ Os cartões não são só transparentes. Eles funcionam como vidro de verdade: a
 </tr>
 <tr>
 <td valign="top" width="100%"><img src="images/glass-light.webp" alt="No modo Claro"><br><b>No modo Claro</b><br>O mesmo vidro, agora limpo e luminoso.</td>
+</tr>
+<tr>
+<td valign="top" width="100%"><img src="images/new-glass.webp" alt="Cristal, novo na 1.04"><br><b>Cristal, novo na 1.04</b><br>Uma moldura grossa que funciona como lente sobre as capas.</td>
 </tr>
 </table>
 
@@ -133,7 +137,9 @@ Abra sem sair do que você está jogando. Eles aparecem sobre o tema em moviment
 - **146 ícones de consoles desenhados para o launcher**, com uma versão para o Claro e outra para o Escuro e o OLED. Você também pode usar o seu próprio pacote de ícones
 - **Apps do Android** em lista ou em grade, como os jogos
 - **Claro, Escuro e OLED**, o seu papel de parede e prévia antes de cada escolha
-- **Toque e controle**, com mapeamento de botões
+- **Toque e controle**, com mapeamento de botões e um modo de toque completo com botões na tela
+- **DualSense e Xbox por Bluetooth** funcionando como o controle embutido, com vibração (testado só no AYN Odin)
+- **Duas telas** (experimental) e um desenho que se encaixa em telas quadradas e ultralargas
 - **8 idiomas**: português, inglês, espanhol, francês, alemão, italiano, japonês e chinês
 
 ## Instalar
@@ -165,7 +171,7 @@ Leia a [política de privacidade](PRIVACY.md).
 
 - Perfil sincronizado entre aparelhos pelo Google Drive
 - Suporte ao ScreenScraper
-- Aparelhos de duas telas
+- Testes em aparelhos reais de duas telas
 
 ## Bom saber
 
